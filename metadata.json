@@ -1,0 +1,8 @@
+{
+  "name": "ChromaVision - Premium Painting & Design",
+  "description": "Professional interior and exterior painting services that turn your imagination into reality with digital previews and expert color consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
